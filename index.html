@@ -41,12 +41,12 @@ a{color:inherit}
     <div class="card">
       <div>
         <h1>Diego Párraga</h1>
-        <p class="role">Flutter developer and QA tester with a UI/UX and game design eye, based in Madrid</p>
+        <p class="role">Flutter developer and QA tester with a UI/UX eye, based in Madrid</p>
       </div>
       <div>
         <div class="who">Hi, nice to meet you</div>
         <p>I build mobile apps in Flutter and Dart, and I test them with the eye of a QA. I have shipped a self-service ordering kiosk, worked on a courier app with 10k+ downloads and tested payment flows with 50+ test cases.</p>
-        <p>I am also studying game design, so I care about how every screen feels. This map is the path so far. The castle is the next level, and I would love it to be your team.</p>
+        <p>I care about how every screen feels and how every flow behaves under pressure. This map is the path so far. The castle is the next level, and I would love it to be your team.</p>
       </div>
     </div>
   </div></div>
@@ -64,7 +64,7 @@ a{color:inherit}
     <div class="stat"><b>10k+</b><span>downloads on the courier app I worked on</span></div>
     <div class="stat"><b>50+</b><span>test cases designed for payment and onboarding flows</span></div>
     <div class="stat"><b>3</b><span>apps in production, kiosk, courier and food delivery</span></div>
-    <div class="stat"><b>25/25</b><span>seeded bugs found in the uTest AcademyBugs challenge</span></div>
+    <div class="stat"><b>8+</b><span>Android and iOS devices covered in compatibility testing</span></div>
   </div>
 </section>
 
@@ -133,7 +133,7 @@ footer{padding:24px max(5vw,16px) 36px;text-align:center;color:var(--soft);font-
 const flag='<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="1" width="1" height="6" fill="#fff"/><rect x="3" y="1" width="3" height="3" fill="#f6b13d"/></svg>';
 const castle='<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="3" width="6" height="4" fill="#fff"/><rect x="1" y="2" width="1" height="1" fill="#fff"/><rect x="3" y="2" width="2" height="1" fill="#fff"/><rect x="6" y="2" width="1" height="1" fill="#fff"/><rect x="3" y="5" width="2" height="2" fill="#3f9dbb"/></svg>';
 const lv=[
- ['Cleared','Self-service kiosks in production','Built ordering kiosks in Flutter and Dart with about 25 screens and dynamic menus for each food business, covering menu, cart, checkout and invoicing over REST with a NestJS backend.'],
+ ['Cleared','Self-service kiosks in production','Built ordering kiosks in Flutter and Dart with about 25 screens and dynamic menus for each food business, covering the full order, payment and invoicing flow over REST with a NestJS backend.'],
  ['Cleared','Motoclick Drivers','Redesigned in Figma and built in Flutter the batch multi-order flow of a courier app with 10k+ downloads on Google Play, cutting it from 7 to 4 steps per delivery.'],
  ['Cleared','Mobile QA','Designed 50+ test cases and pre-release checklists adopted across 3 products, with regression, API testing in Postman and bug reports in Jira. Production bugs dropped by about 40%.'],
  ['Cleared','Mobbin scraper','Browser automation in Python and Playwright that downloads about 300 UI reference screens a week and saves me 2 hours of manual work.'],
@@ -146,7 +146,7 @@ const it=[
  ['UI/UX and flows','Figma, user flows, prototypes and UX audits turned into simple, fast screens',px('#e2574c','#f6b13d','#fff')],
  ['NestJS and SQL','TypeScript, REST endpoints and PostgreSQL or MySQL queries behind the apps I build',px('#3a3550','#8e88a8','#fff')],
  ['QA and testing','Jira, Postman, Playwright, regression, exploratory and E2E testing on 8+ real devices',px('#f6b13d','#ffe0a1','#e2574c')],
- ['Game design','Master\u2019s at U-tad, mechanics, progression systems and structured playtesting',px('#3f9dbb','#9fd6e6','#fff')]
+ ['Game design','Mechanics, progression systems and player feedback, applied to product flows',px('#3f9dbb','#9fd6e6','#fff')]
 ];
 document.getElementById('grid').innerHTML=it.map(x=>`<div class="it">${x[2]}<h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('');
 }

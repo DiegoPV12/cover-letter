@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diego Párraga cover letter</title>
-<meta name="claude:search" content="A cover letter designed like a retro game world map, with a pixel art island where each past project is a cleared level on a winding path that leads to a castle. It introduces a junior mobile engineer, lists his skills as an item inventory and ends with a press start call to action. Also known as a game-themed resume or overworld portfolio.">
+<meta name="claude:search" content="A cover letter designed like a retro game world map, with a pixel art island where each past project is a cleared level on a winding path that leads to a castle. It introduces a junior Flutter developer and QA tester, shows key numbers, lists his skills as an item inventory and ends with a press start call to action. Also known as a game-themed resume or overworld portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <style>
@@ -41,16 +41,32 @@ a{color:inherit}
     <div class="card">
       <div>
         <h1>Diego Párraga</h1>
-        <p class="role">Flutter developer, UI/UX designer and Game Design student in Madrid</p>
+        <p class="role">Flutter developer and QA tester with a UI/UX and game design eye, based in Madrid</p>
       </div>
       <div>
-        <div class="who">Hi Symmetry team</div>
-        <p>I build mobile apps in Flutter and I love designing the flows people actually walk through, screen by screen.</p>
-        <p>Your app turns getting stronger into a game, and that is exactly where my two worlds meet. This is the path that brought me to your castle.</p>
+        <div class="who">Hi, nice to meet you</div>
+        <p>I build mobile apps in Flutter and Dart, and I test them with the eye of a QA. I have shipped a self-service ordering kiosk, worked on a courier app with 10k+ downloads and tested payment flows with 50+ test cases.</p>
+        <p>I am also studying game design, so I care about how every screen feels. This map is the path so far. The castle is the next level, and I would love it to be your team.</p>
       </div>
     </div>
   </div></div>
 </header>
+
+<style>
+.stats{padding-top:18px;padding-bottom:0}
+.st4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px 18px}
+.stat b{display:block;font-family:"Silkscreen",monospace;font-weight:400;font-size:clamp(26px,3.4vw,34px);color:var(--coral);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{color:var(--soft);font-size:15px}
+</style>
+<section class="band stats" aria-label="Player stats">
+  <div class="wrap st4">
+    <div class="stat"><b>10k+</b><span>downloads on the courier app I worked on</span></div>
+    <div class="stat"><b>50+</b><span>test cases designed for payment and onboarding flows</span></div>
+    <div class="stat"><b>3</b><span>apps in production, kiosk, courier and food delivery</span></div>
+    <div class="stat"><b>25/25</b><span>seeded bugs found in the uTest AcademyBugs challenge</span></div>
+  </div>
+</section>
 
 <style>
 .levels h2,.items h2,.start h2{font-size:clamp(26px,4vw,38px);margin-bottom:24px}
@@ -102,7 +118,7 @@ footer{padding:24px max(5vw,16px) 36px;text-align:center;color:var(--soft);font-
   <div class="wrap">
     <h2>Press start</h2>
     <div class="card">
-      <p>I want to be taught, I am happy with direct feedback and I have real hours to give. If you think I fit, I would love to talk and show you how I build. Thanks for reading, Diego.</p>
+      <p>I like to learn fast, I am happy with direct feedback and I am open to Madrid or remote roles. If you think I fit, I would love to talk and show you how I build and test. Thanks for reading, Diego.</p>
       <div class="links">
         <a class="btn" href="https://www.linkedin.com/in/diego-p%C3%A1rraga-vaca-494635287">LinkedIn</a>
         <a class="btn alt" href="https://github.com/DiegoPV12">GitHub</a>
@@ -117,20 +133,20 @@ footer{padding:24px max(5vw,16px) 36px;text-align:center;color:var(--soft);font-
 const flag='<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="1" width="1" height="6" fill="#fff"/><rect x="3" y="1" width="3" height="3" fill="#f6b13d"/></svg>';
 const castle='<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="3" width="6" height="4" fill="#fff"/><rect x="1" y="2" width="1" height="1" fill="#fff"/><rect x="3" y="2" width="2" height="1" fill="#fff"/><rect x="6" y="2" width="1" height="1" fill="#fff"/><rect x="3" y="5" width="2" height="2" fill="#3f9dbb"/></svg>';
 const lv=[
- ['Cleared','Self-service kiosks in production','Built ordering kiosks in Flutter with dynamic menus for each food business, and designed the full flow from menu and cart to checkout and invoicing.'],
- ['Cleared','Motoclick Drivers','Worked on several flows of a courier app with 10k+ downloads on Google Play, including the multi order batch flow, where I redesigned the UX and UI.'],
- ['Cleared','Mobile QA','Covered onboarding, payments and order tracking flows with 50+ test cases and checklists that became the team standard.'],
- ['Cleared','Mobbin scraper','A side project in Python and Playwright that downloads the free weekly flows I use as design references.'],
- ['Next level','Junior Mobile Engineer at Symmetry','Shipping Flutter screens from week one, polishing flows like onboarding and workout logging, and learning fast with your team.']
+ ['Cleared','Self-service kiosks in production','Built ordering kiosks in Flutter and Dart with about 25 screens and dynamic menus for each food business, covering menu, cart, checkout and invoicing over REST with a NestJS backend.'],
+ ['Cleared','Motoclick Drivers','Redesigned in Figma and built in Flutter the batch multi-order flow of a courier app with 10k+ downloads on Google Play, cutting it from 7 to 4 steps per delivery.'],
+ ['Cleared','Mobile QA','Designed 50+ test cases and pre-release checklists adopted across 3 products, with regression, API testing in Postman and bug reports in Jira. Production bugs dropped by about 40%.'],
+ ['Cleared','Mobbin scraper','Browser automation in Python and Playwright that downloads about 300 UI reference screens a week and saves me 2 hours of manual work.'],
+ ['Next level','Your team','Junior Flutter developer or QA tester, shipping tested features from week one and learning fast with direct feedback.']
 ];
 document.getElementById('path').innerHTML=lv.map((l,i)=>`<div class="lv${i===lv.length-1?' next':''}"><div class="node">${i===lv.length-1?castle:flag}</div><div><div class="st">${l[0]}</div><h3>${l[1]}</h3><p>${l[2]}</p></div></div>`).join('');
 const px=(a,b,c)=>`<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="0" fill="${a}"/><rect x="2" y="2" width="4" height="4" fill="${b}"/><rect x="3" y="3" width="2" height="2" fill="${c}"/></svg>`;
 const it=[
- ['Flutter and Dart','Cross-platform apps for Android and iOS, including touchscreen kiosks',px('#3f6fd8','#7ea6f0','#fff')],
- ['UI/UX and flows','Figma, user flows and UX audits turned into simple, fast screens',px('#e2574c','#f6b13d','#fff')],
- ['NestJS and SQL','REST APIs and data on the backend side of the apps I build',px('#3a3550','#8e88a8','#fff')],
- ['QA mindset','Functional, regression and end to end testing on real devices',px('#f6b13d','#ffe0a1','#e2574c')],
- ['Game design','Master\u2019s at U-tad, mechanics, progression systems and playtesting',px('#3f9dbb','#9fd6e6','#fff')]
+ ['Flutter and Dart','Provider (MVVM), Material Design 3, Firebase and REST APIs, for Android, iOS and touchscreen kiosks',px('#3f6fd8','#7ea6f0','#fff')],
+ ['UI/UX and flows','Figma, user flows, prototypes and UX audits turned into simple, fast screens',px('#e2574c','#f6b13d','#fff')],
+ ['NestJS and SQL','TypeScript, REST endpoints and PostgreSQL or MySQL queries behind the apps I build',px('#3a3550','#8e88a8','#fff')],
+ ['QA and testing','Jira, Postman, Playwright, regression, exploratory and E2E testing on 8+ real devices',px('#f6b13d','#ffe0a1','#e2574c')],
+ ['Game design','Master\u2019s at U-tad, mechanics, progression systems and structured playtesting',px('#3f9dbb','#9fd6e6','#fff')]
 ];
 document.getElementById('grid').innerHTML=it.map(x=>`<div class="it">${x[2]}<h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('');
 }
